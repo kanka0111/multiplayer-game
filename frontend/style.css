@@ -1,0 +1,31 @@
+body {
+    background: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #38bdf8;
+}
+
+.game-info {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 15px;
+}
+
+#gameCanvas {
+    background: #1f2937;
+    border: 3px solid #38bdf8;
+    max-width: 95%;
+    height: auto;
+}
+
+#scoreboard {
+    list-style: none;
+    padding: 0;
+}
